@@ -1,0 +1,12 @@
+# Node & Hardhat
+node_modules/
+cache/
+artifacts/
+coverage/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea/
+.DS_Store
+
